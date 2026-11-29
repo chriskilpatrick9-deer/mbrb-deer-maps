@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 3 \u00b7 MN River Valley \u2013 Bloomington Ferry",
- "built_at": "2026-11-29T09:02:05-06:00",
- "built_at_label": "Nov 29, 2026 9:02 AM CT",
- "snapshot_label": "Nov 29, 2026 9:02 AM CT",
+ "built_at": "2026-11-29T12:06:25-06:00",
+ "built_at_label": "Nov 29, 2026 12:06 PM CT",
+ "snapshot_label": "Nov 29, 2026 12:06 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Nov 29 9:02 AM CT",
- "open_sessions_count": 1,
+ "open_sessions_now_label": "Nov 29 12:06 PM CT",
+ "open_sessions_count": 0,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -1634,9 +1634,9 @@
   "2026-11-29": {
    "1": {
     "sessions": 1,
-    "open": 1,
+    "open": 0,
     "zero_len": 0,
-    "hours": 0.0,
+    "hours": 1.2,
     "seen_all": 0,
     "seen_rate": 0
    }
@@ -1647,9 +1647,9 @@
    "2026-11-29": {
     "1": {
      "sessions": 1,
-     "open": 1,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
+     "hours": 1.2,
      "seen_all": 0,
      "seen_rate": 0
     }

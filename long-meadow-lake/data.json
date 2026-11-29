@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 2 \u00b7 MN River Valley \u2013 Long Meadow Lake",
- "built_at": "2026-11-29T09:02:08-06:00",
- "built_at_label": "Nov 29, 2026 9:02 AM CT",
- "snapshot_label": "Nov 29, 2026 9:02 AM CT",
+ "built_at": "2026-11-29T12:06:27-06:00",
+ "built_at_label": "Nov 29, 2026 12:06 PM CT",
+ "snapshot_label": "Nov 29, 2026 12:06 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Nov 29 9:02 AM CT",
- "open_sessions_count": 0,
+ "open_sessions_now_label": "Nov 29 12:06 PM CT",
+ "open_sessions_count": 6,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -14,7 +14,8 @@
  ],
  "setup_days": [
   "2026-10-04",
-  "2026-11-01"
+  "2026-11-01",
+  "2026-11-29"
  ],
  "pre_hunt_days": [
   "2026-10-03",
@@ -34,7 +35,8 @@
   "2026-11-04": "Wed Nov 4",
   "2026-11-17": "Tue Nov 17",
   "2026-11-25": "Wed Nov 25",
-  "2026-11-28": "Sat Nov 28"
+  "2026-11-28": "Sat Nov 28",
+  "2026-11-29": "Nov 29 (stand setup)"
  },
  "zones": [
   {
@@ -10139,10 +10141,62 @@
     "seen_all": 0,
     "seen_rate": 0
    }
+  },
+  "2026-11-29": {
+   "Central": {
+    "sessions": 6,
+    "open": 3,
+    "zero_len": 0,
+    "hours": 3.05,
+    "seen_all": 1,
+    "seen_rate": 1
+   },
+   "North East": {
+    "sessions": 2,
+    "open": 2,
+    "zero_len": 0,
+    "hours": 0.0,
+    "seen_all": 0,
+    "seen_rate": 0
+   },
+   "South West": {
+    "sessions": 1,
+    "open": 1,
+    "zero_len": 0,
+    "hours": 0.0,
+    "seen_all": 0,
+    "seen_rate": 0
+   }
   }
  },
  "by_day_ap": {
   "AM": {
+   "2026-11-29": {
+    "Central": {
+     "sessions": 6,
+     "open": 3,
+     "zero_len": 0,
+     "hours": 3.05,
+     "seen_all": 1,
+     "seen_rate": 1
+    },
+    "North East": {
+     "sessions": 2,
+     "open": 2,
+     "zero_len": 0,
+     "hours": 0.0,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "South West": {
+     "sessions": 1,
+     "open": 1,
+     "zero_len": 0,
+     "hours": 0.0,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
    "2026-11-28": {
     "South West": {
      "sessions": 1,
@@ -10569,9 +10623,9 @@
   }
  },
  "totals": {
-  "timesheet_rows": 149,
-  "seen": 149,
-  "page_footer_seen": 149
+  "timesheet_rows": 158,
+  "seen": 150,
+  "page_footer_seen": 150
  },
  "unplaced": {
   "sits": 0,
@@ -10587,7 +10641,7 @@
   "expected -1 zones, found 3",
   "expected -1 parking points, found 1",
   "1 timesheet rows have In == Out (0 hours; kept, add no hours)",
-  "31 rows on stand-setup days (2026-10-04, 2026-11-01) excluded from hunt-day totals",
+  "40 rows on stand-setup days (2026-10-04, 2026-11-01, 2026-11-29) excluded from hunt-day totals",
   "5 rows on non-hunt days (2026-10-03, 2026-10-30, 2026-11-17, 2026-11-25, 2026-11-28) excluded from hunt-day totals"
  ],
  "recovery": {
