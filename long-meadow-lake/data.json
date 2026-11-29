@@ -1,10 +1,10 @@
 {
  "title": "MBRB Hunt 2 \u00b7 MN River Valley \u2013 Long Meadow Lake",
- "built_at": "2026-11-19T13:20:54-06:00",
- "built_at_label": "Nov 19, 2026 1:20 PM CT",
- "snapshot_label": "Nov 19, 2026 1:20 PM CT",
+ "built_at": "2026-11-29T09:02:08-06:00",
+ "built_at_label": "Nov 29, 2026 9:02 AM CT",
+ "snapshot_label": "Nov 29, 2026 9:02 AM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Nov 19 1:20 PM CT",
+ "open_sessions_now_label": "Nov 29 9:02 AM CT",
  "open_sessions_count": 0,
  "hunt_days": [
   "2026-10-05",
@@ -19,7 +19,9 @@
  "pre_hunt_days": [
   "2026-10-03",
   "2026-10-30",
-  "2026-11-17"
+  "2026-11-17",
+  "2026-11-25",
+  "2026-11-28"
  ],
  "day_labels": {
   "2026-10-03": "Sat Oct 3",
@@ -30,7 +32,9 @@
   "2026-10-30": "Fri Oct 30",
   "2026-11-01": "Nov 1 (stand setup)",
   "2026-11-04": "Wed Nov 4",
-  "2026-11-17": "Tue Nov 17"
+  "2026-11-17": "Tue Nov 17",
+  "2026-11-25": "Wed Nov 25",
+  "2026-11-28": "Sat Nov 28"
  },
  "zones": [
   {
@@ -10115,10 +10119,50 @@
     "seen_all": 0,
     "seen_rate": 0
    }
+  },
+  "2026-11-25": {
+   "South West": {
+    "sessions": 1,
+    "open": 0,
+    "zero_len": 0,
+    "hours": 4.733,
+    "seen_all": 0,
+    "seen_rate": 0
+   }
+  },
+  "2026-11-28": {
+   "South West": {
+    "sessions": 1,
+    "open": 0,
+    "zero_len": 0,
+    "hours": 1.233,
+    "seen_all": 0,
+    "seen_rate": 0
+   }
   }
  },
  "by_day_ap": {
   "AM": {
+   "2026-11-28": {
+    "South West": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.233,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-11-25": {
+    "South West": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 4.733,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
    "2026-11-17": {
     "South West": {
      "sessions": 1,
@@ -10525,7 +10569,7 @@
   }
  },
  "totals": {
-  "timesheet_rows": 147,
+  "timesheet_rows": 149,
   "seen": 149,
   "page_footer_seen": 149
  },
@@ -10544,7 +10588,7 @@
   "expected -1 parking points, found 1",
   "1 timesheet rows have In == Out (0 hours; kept, add no hours)",
   "31 rows on stand-setup days (2026-10-04, 2026-11-01) excluded from hunt-day totals",
-  "3 rows on non-hunt days (2026-10-03, 2026-10-30, 2026-11-17) excluded from hunt-day totals"
+  "5 rows on non-hunt days (2026-10-03, 2026-10-30, 2026-11-17, 2026-11-25, 2026-11-28) excluded from hunt-day totals"
  ],
  "recovery": {
   "by_zone": {
