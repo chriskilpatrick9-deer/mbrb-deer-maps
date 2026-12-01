@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 3 \u00b7 MN River Valley \u2013 Bloomington Ferry",
- "built_at": "2026-12-01T12:11:21-06:00",
- "built_at_label": "Dec 1, 2026 12:11 PM CT",
- "snapshot_label": "Dec 1, 2026 12:11 PM CT",
+ "built_at": "2026-12-01T15:09:02-06:00",
+ "built_at_label": "Dec 1, 2026 3:09 PM CT",
+ "snapshot_label": "Dec 1, 2026 3:09 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Dec 1 12:11 PM CT",
- "open_sessions_count": 2,
+ "open_sessions_now_label": "Dec 1 3:09 PM CT",
+ "open_sessions_count": 3,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -1697,8 +1697,8 @@
     "seen_rate": 0
    },
    "2": {
-    "sessions": 1,
-    "open": 0,
+    "sessions": 2,
+    "open": 1,
     "zero_len": 0,
     "hours": 5.633,
     "seen_all": 1,
@@ -1715,6 +1715,196 @@
   }
  },
  "by_day_ap": {
+  "PM": {
+   "2026-12-01": {
+    "2": {
+     "sessions": 1,
+     "open": 1,
+     "zero_len": 0,
+     "hours": 0.0,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-11-30": {
+    "1": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 3.133,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "4": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 3.683,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 4.333,
+     "seen_all": 2,
+     "seen_rate": 2
+    }
+   },
+   "2026-11-29": {
+    "4": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 0.567,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.667,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "1": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 0.833,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-11-04": {
+    "1": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 0.783,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-11-01": {
+    "1": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.067,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-10-07": {
+    "1": {
+     "sessions": 3,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 8.217,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "4": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 3.35,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 6.75,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-10-06": {
+    "1": {
+     "sessions": 3,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 9.133,
+     "seen_all": 2,
+     "seen_rate": 2
+    },
+    "4": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 3.433,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 4.567,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-10-05": {
+    "1": {
+     "sessions": 4,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 8.367,
+     "seen_all": 1,
+     "seen_rate": 1
+    },
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 3.083,
+     "seen_all": 1,
+     "seen_rate": 1
+    },
+    "4": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 4.967,
+     "seen_all": 3,
+     "seen_rate": 3
+    }
+   },
+   "2026-10-04": {
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.683,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "1": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.867,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-09-16": {
+    "2": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.017,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   }
+  },
   "AM": {
    "2026-12-01": {
     "4": {
@@ -1918,186 +2108,6 @@
      "seen_rate": 0
     }
    }
-  },
-  "PM": {
-   "2026-11-30": {
-    "1": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 3.133,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "4": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 3.683,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 4.333,
-     "seen_all": 2,
-     "seen_rate": 2
-    }
-   },
-   "2026-11-29": {
-    "4": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 0.567,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.667,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "1": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 0.833,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-11-04": {
-    "1": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 0.783,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-11-01": {
-    "1": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.067,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-10-07": {
-    "1": {
-     "sessions": 3,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 8.217,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "4": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 3.35,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 6.75,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-10-06": {
-    "1": {
-     "sessions": 3,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 9.133,
-     "seen_all": 2,
-     "seen_rate": 2
-    },
-    "4": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 3.433,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 4.567,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-10-05": {
-    "1": {
-     "sessions": 4,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 8.367,
-     "seen_all": 1,
-     "seen_rate": 1
-    },
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 3.083,
-     "seen_all": 1,
-     "seen_rate": 1
-    },
-    "4": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 4.967,
-     "seen_all": 3,
-     "seen_rate": 3
-    }
-   },
-   "2026-10-04": {
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.683,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "1": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.867,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-09-16": {
-    "2": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.017,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   }
   }
  },
  "groups": [],
@@ -2163,7 +2173,7 @@
   }
  },
  "totals": {
-  "timesheet_rows": 67,
+  "timesheet_rows": 68,
   "seen": 46,
   "page_footer_seen": 46
  },

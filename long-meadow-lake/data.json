@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 2 \u00b7 MN River Valley \u2013 Long Meadow Lake",
- "built_at": "2026-12-01T12:11:25-06:00",
- "built_at_label": "Dec 1, 2026 12:11 PM CT",
- "snapshot_label": "Dec 1, 2026 12:11 PM CT",
+ "built_at": "2026-12-01T15:09:06-06:00",
+ "built_at_label": "Dec 1, 2026 3:09 PM CT",
+ "snapshot_label": "Dec 1, 2026 3:09 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Dec 1 12:11 PM CT",
- "open_sessions_count": 1,
+ "open_sessions_now_label": "Dec 1 3:09 PM CT",
+ "open_sessions_count": 7,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -10200,24 +10200,24 @@
   },
   "2026-12-01": {
    "Central": {
-    "sessions": 5,
-    "open": 1,
+    "sessions": 8,
+    "open": 4,
     "zero_len": 0,
     "hours": 12.017,
     "seen_all": 1,
     "seen_rate": 1
    },
    "North East": {
-    "sessions": 3,
-    "open": 0,
+    "sessions": 4,
+    "open": 1,
     "zero_len": 0,
     "hours": 10.417,
     "seen_all": 0,
     "seen_rate": 0
    },
    "South West": {
-    "sessions": 3,
-    "open": 0,
+    "sessions": 5,
+    "open": 2,
     "zero_len": 0,
     "hours": 13.183,
     "seen_all": 0,
@@ -10226,6 +10226,218 @@
   }
  },
  "by_day_ap": {
+  "PM": {
+   "2026-12-01": {
+    "South West": {
+     "sessions": 2,
+     "open": 2,
+     "zero_len": 0,
+     "hours": 0.0,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "North East": {
+     "sessions": 1,
+     "open": 1,
+     "zero_len": 0,
+     "hours": 0.0,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "Central": {
+     "sessions": 3,
+     "open": 3,
+     "zero_len": 0,
+     "hours": 0.0,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-11-30": {
+    "North East": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 6.167,
+     "seen_all": 1,
+     "seen_rate": 1
+    },
+    "South West": {
+     "sessions": 3,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 13.383,
+     "seen_all": 6,
+     "seen_rate": 6
+    },
+    "Central": {
+     "sessions": 4,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 14.0,
+     "seen_all": 5,
+     "seen_rate": 5
+    }
+   },
+   "2026-11-29": {
+    "North East": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.85,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "Central": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.3,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-11-04": {
+    "South West": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 0.033,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "North East": {
+     "sessions": 1,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 0.033,
+     "seen_all": 1,
+     "seen_rate": 1
+    }
+   },
+   "2026-11-01": {
+    "Central": {
+     "sessions": 3,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 2.617,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "South West": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 4.2,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "North East": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 1.817,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   },
+   "2026-10-07": {
+    "Central": {
+     "sessions": 4,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 15.75,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "North East": {
+     "sessions": 3,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 10.517,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "South West": {
+     "sessions": 4,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 13.85,
+     "seen_all": 3,
+     "seen_rate": 3
+    }
+   },
+   "2026-10-06": {
+    "Central": {
+     "sessions": 8,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 37.65,
+     "seen_all": 9,
+     "seen_rate": 9
+    },
+    "North East": {
+     "sessions": 4,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 15.367,
+     "seen_all": 2,
+     "seen_rate": 2
+    },
+    "South West": {
+     "sessions": 3,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 10.95,
+     "seen_all": 6,
+     "seen_rate": 6
+    }
+   },
+   "2026-10-05": {
+    "Central": {
+     "sessions": 11,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 32.283,
+     "seen_all": 23,
+     "seen_rate": 23
+    },
+    "South West": {
+     "sessions": 4,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 14.883,
+     "seen_all": 2,
+     "seen_rate": 2
+    },
+    "North East": {
+     "sessions": 5,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 21.283,
+     "seen_all": 4,
+     "seen_rate": 4
+    }
+   },
+   "2026-10-04": {
+    "Central": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 3.3,
+     "seen_all": 0,
+     "seen_rate": 0
+    },
+    "South West": {
+     "sessions": 2,
+     "open": 0,
+     "zero_len": 0,
+     "hours": 2.633,
+     "seen_all": 0,
+     "seen_rate": 0
+    }
+   }
+  },
   "AM": {
    "2026-12-01": {
     "Central": {
@@ -10511,192 +10723,6 @@
      "seen_rate": 0
     }
    }
-  },
-  "PM": {
-   "2026-11-30": {
-    "North East": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 6.167,
-     "seen_all": 1,
-     "seen_rate": 1
-    },
-    "South West": {
-     "sessions": 3,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 13.383,
-     "seen_all": 6,
-     "seen_rate": 6
-    },
-    "Central": {
-     "sessions": 4,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 14.0,
-     "seen_all": 5,
-     "seen_rate": 5
-    }
-   },
-   "2026-11-29": {
-    "North East": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.85,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "Central": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.3,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-11-04": {
-    "South West": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 0.033,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "North East": {
-     "sessions": 1,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 0.033,
-     "seen_all": 1,
-     "seen_rate": 1
-    }
-   },
-   "2026-11-01": {
-    "Central": {
-     "sessions": 3,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 2.617,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "South West": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 4.2,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "North East": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 1.817,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   },
-   "2026-10-07": {
-    "Central": {
-     "sessions": 4,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 15.75,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "North East": {
-     "sessions": 3,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 10.517,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "South West": {
-     "sessions": 4,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 13.85,
-     "seen_all": 3,
-     "seen_rate": 3
-    }
-   },
-   "2026-10-06": {
-    "Central": {
-     "sessions": 8,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 37.65,
-     "seen_all": 9,
-     "seen_rate": 9
-    },
-    "North East": {
-     "sessions": 4,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 15.367,
-     "seen_all": 2,
-     "seen_rate": 2
-    },
-    "South West": {
-     "sessions": 3,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 10.95,
-     "seen_all": 6,
-     "seen_rate": 6
-    }
-   },
-   "2026-10-05": {
-    "Central": {
-     "sessions": 11,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 32.283,
-     "seen_all": 23,
-     "seen_rate": 23
-    },
-    "South West": {
-     "sessions": 4,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 14.883,
-     "seen_all": 2,
-     "seen_rate": 2
-    },
-    "North East": {
-     "sessions": 5,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 21.283,
-     "seen_all": 4,
-     "seen_rate": 4
-    }
-   },
-   "2026-10-04": {
-    "Central": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 3.3,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "South West": {
-     "sessions": 2,
-     "open": 0,
-     "zero_len": 0,
-     "hours": 2.633,
-     "seen_all": 0,
-     "seen_rate": 0
-    }
-   }
   }
  },
  "groups": [],
@@ -10775,7 +10801,7 @@
   }
  },
  "totals": {
-  "timesheet_rows": 192,
+  "timesheet_rows": 198,
   "seen": 195,
   "page_footer_seen": 195
  },
