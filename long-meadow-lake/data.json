@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 2 \u00b7 MN River Valley \u2013 Long Meadow Lake",
- "built_at": "2026-12-01T09:07:52-06:00",
- "built_at_label": "Dec 1, 2026 9:07 AM CT",
- "snapshot_label": "Dec 1, 2026 9:07 AM CT",
+ "built_at": "2026-12-01T12:11:25-06:00",
+ "built_at_label": "Dec 1, 2026 12:11 PM CT",
+ "snapshot_label": "Dec 1, 2026 12:11 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Dec 1 9:07 AM CT",
- "open_sessions_count": 9,
+ "open_sessions_now_label": "Dec 1 12:11 PM CT",
+ "open_sessions_count": 1,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -10200,26 +10200,26 @@
   },
   "2026-12-01": {
    "Central": {
-    "sessions": 4,
-    "open": 3,
+    "sessions": 5,
+    "open": 1,
     "zero_len": 0,
-    "hours": 2.033,
-    "seen_all": 0,
-    "seen_rate": 0
+    "hours": 12.017,
+    "seen_all": 1,
+    "seen_rate": 1
    },
    "North East": {
     "sessions": 3,
-    "open": 3,
+    "open": 0,
     "zero_len": 0,
-    "hours": 0.0,
+    "hours": 10.417,
     "seen_all": 0,
     "seen_rate": 0
    },
    "South West": {
     "sessions": 3,
-    "open": 3,
+    "open": 0,
     "zero_len": 0,
-    "hours": 0.0,
+    "hours": 13.183,
     "seen_all": 0,
     "seen_rate": 0
    }
@@ -10228,27 +10228,27 @@
  "by_day_ap": {
   "AM": {
    "2026-12-01": {
+    "Central": {
+     "sessions": 5,
+     "open": 1,
+     "zero_len": 0,
+     "hours": 12.017,
+     "seen_all": 1,
+     "seen_rate": 1
+    },
     "North East": {
      "sessions": 3,
-     "open": 3,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
-     "seen_all": 0,
-     "seen_rate": 0
-    },
-    "Central": {
-     "sessions": 4,
-     "open": 3,
-     "zero_len": 0,
-     "hours": 2.033,
+     "hours": 10.417,
      "seen_all": 0,
      "seen_rate": 0
     },
     "South West": {
      "sessions": 3,
-     "open": 3,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
+     "hours": 13.183,
      "seen_all": 0,
      "seen_rate": 0
     }
@@ -10775,9 +10775,9 @@
   }
  },
  "totals": {
-  "timesheet_rows": 191,
-  "seen": 194,
-  "page_footer_seen": 194
+  "timesheet_rows": 192,
+  "seen": 195,
+  "page_footer_seen": 195
  },
  "unplaced": {
   "sits": 0,
