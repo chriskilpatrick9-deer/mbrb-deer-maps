@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 2 \u00b7 MN River Valley \u2013 Long Meadow Lake",
- "built_at": "2026-12-01T15:09:06-06:00",
- "built_at_label": "Dec 1, 2026 3:09 PM CT",
- "snapshot_label": "Dec 1, 2026 3:09 PM CT",
+ "built_at": "2026-12-01T18:03:20-06:00",
+ "built_at_label": "Dec 1, 2026 6:03 PM CT",
+ "snapshot_label": "Dec 1, 2026 6:03 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Dec 1 3:09 PM CT",
- "open_sessions_count": 7,
+ "open_sessions_now_label": "Dec 1 6:03 PM CT",
+ "open_sessions_count": 0,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -10200,57 +10200,57 @@
   },
   "2026-12-01": {
    "Central": {
-    "sessions": 8,
-    "open": 4,
+    "sessions": 11,
+    "open": 0,
     "zero_len": 0,
-    "hours": 12.017,
-    "seen_all": 1,
-    "seen_rate": 1
+    "hours": 42.383,
+    "seen_all": 25,
+    "seen_rate": 25
    },
    "North East": {
-    "sessions": 4,
-    "open": 1,
+    "sessions": 5,
+    "open": 0,
     "zero_len": 0,
-    "hours": 10.417,
+    "hours": 14.783,
     "seen_all": 0,
     "seen_rate": 0
    },
    "South West": {
     "sessions": 5,
-    "open": 2,
+    "open": 0,
     "zero_len": 0,
-    "hours": 13.183,
-    "seen_all": 0,
-    "seen_rate": 0
+    "hours": 17.883,
+    "seen_all": 3,
+    "seen_rate": 3
    }
   }
  },
  "by_day_ap": {
   "PM": {
    "2026-12-01": {
-    "South West": {
-     "sessions": 2,
-     "open": 2,
+    "Central": {
+     "sessions": 6,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
-     "seen_all": 0,
-     "seen_rate": 0
+     "hours": 18.233,
+     "seen_all": 24,
+     "seen_rate": 24
     },
     "North East": {
-     "sessions": 1,
-     "open": 1,
+     "sessions": 2,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
+     "hours": 4.367,
      "seen_all": 0,
      "seen_rate": 0
     },
-    "Central": {
-     "sessions": 3,
-     "open": 3,
+    "South West": {
+     "sessions": 2,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
-     "seen_all": 0,
-     "seen_rate": 0
+     "hours": 4.7,
+     "seen_all": 3,
+     "seen_rate": 3
     }
    },
    "2026-11-30": {
@@ -10442,9 +10442,9 @@
    "2026-12-01": {
     "Central": {
      "sessions": 5,
-     "open": 1,
+     "open": 0,
      "zero_len": 0,
-     "hours": 12.017,
+     "hours": 24.15,
      "seen_all": 1,
      "seen_rate": 1
     },
@@ -10801,9 +10801,9 @@
   }
  },
  "totals": {
-  "timesheet_rows": 198,
-  "seen": 195,
-  "page_footer_seen": 195
+  "timesheet_rows": 202,
+  "seen": 222,
+  "page_footer_seen": 222
  },
  "unplaced": {
   "sits": 0,
