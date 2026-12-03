@@ -1,11 +1,11 @@
 {
  "title": "MBRB Hunt 3 \u00b7 MN River Valley \u2013 Bloomington Ferry",
- "built_at": "2026-12-02T15:06:51-06:00",
- "built_at_label": "Dec 2, 2026 3:06 PM CT",
- "snapshot_label": "Dec 2, 2026 3:06 PM CT",
+ "built_at": "2026-12-02T18:09:23-06:00",
+ "built_at_label": "Dec 2, 2026 6:09 PM CT",
+ "snapshot_label": "Dec 2, 2026 6:09 PM CT",
  "open_sessions_mode": "skip",
- "open_sessions_now_label": "Dec 2 3:06 PM CT",
- "open_sessions_count": 4,
+ "open_sessions_now_label": "Dec 2 6:09 PM CT",
+ "open_sessions_count": 0,
  "hunt_days": [
   "2026-10-05",
   "2026-10-06",
@@ -1718,27 +1718,27 @@
   "2026-12-02": {
    "1": {
     "sessions": 4,
-    "open": 2,
+    "open": 0,
     "zero_len": 0,
-    "hours": 5.717,
+    "hours": 21.2,
     "seen_all": 1,
     "seen_rate": 1
    },
    "2": {
     "sessions": 2,
-    "open": 1,
+    "open": 0,
     "zero_len": 0,
-    "hours": 3.983,
+    "hours": 8.817,
     "seen_all": 2,
     "seen_rate": 2
    },
    "4": {
-    "sessions": 2,
-    "open": 1,
+    "sessions": 3,
+    "open": 0,
     "zero_len": 0,
-    "hours": 4.467,
-    "seen_all": 0,
-    "seen_rate": 0
+    "hours": 8.217,
+    "seen_all": 2,
+    "seen_rate": 2
    }
   }
  },
@@ -1746,26 +1746,26 @@
   "PM": {
    "2026-12-02": {
     "4": {
-     "sessions": 1,
-     "open": 1,
+     "sessions": 2,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
-     "seen_all": 0,
-     "seen_rate": 0
+     "hours": 3.75,
+     "seen_all": 2,
+     "seen_rate": 2
     },
     "1": {
      "sessions": 1,
-     "open": 1,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
+     "hours": 3.733,
      "seen_all": 0,
      "seen_rate": 0
     },
     "2": {
      "sessions": 1,
-     "open": 1,
+     "open": 0,
      "zero_len": 0,
-     "hours": 0.0,
+     "hours": 4.833,
      "seen_all": 0,
      "seen_rate": 0
     }
@@ -1979,9 +1979,9 @@
    "2026-12-02": {
     "1": {
      "sessions": 3,
-     "open": 1,
+     "open": 0,
      "zero_len": 0,
-     "hours": 5.717,
+     "hours": 17.467,
      "seen_all": 1,
      "seen_rate": 1
     },
@@ -2232,7 +2232,7 @@
    "4": {
     "Adult Doe": 0,
     "Fawn Doe": 0,
-    "Fawn Buck": 0,
+    "Fawn Buck": 1,
     "Adult Buck": 0
    }
   },
@@ -2242,10 +2242,16 @@
    "Fawn Buck",
    "Adult Buck"
   ],
-  "total": 3,
+  "total": 4,
   "date_filterable": false,
   "by_zone_ap": {
    "AM": {
+    "4": {
+     "Adult Doe": 0,
+     "Fawn Doe": 0,
+     "Fawn Buck": 1,
+     "Adult Buck": 0
+    },
     "1": {
      "Adult Doe": 0,
      "Fawn Doe": 0,
@@ -2269,9 +2275,9 @@
   }
  },
  "totals": {
-  "timesheet_rows": 78,
-  "seen": 50,
-  "page_footer_seen": 50
+  "timesheet_rows": 79,
+  "seen": 52,
+  "page_footer_seen": 52
  },
  "unplaced": {
   "sits": 0,
@@ -2292,6 +2298,11 @@
  ],
  "recovery": {
   "by_zone": {
+   "4": {
+    "n": 1,
+    "rec": 1,
+    "other": {}
+   },
    "1": {
     "n": 2,
     "rec": 2,
@@ -2305,8 +2316,8 @@
     }
    }
   },
-  "n": 3,
-  "rec": 2,
+  "n": 4,
+  "rec": 3,
   "other": {
    "Wounded": 1
   }
